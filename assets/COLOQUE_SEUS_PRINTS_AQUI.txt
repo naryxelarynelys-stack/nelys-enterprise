@@ -1,6 +1,0 @@
-Coloque nesta pasta os 4 prints de tela (e opcionalmente um vídeo .mp4) com os nomes exatos abaixo para que apareçam automaticamente no README.md do GitHub:
-
-1. 01_first_boot_license.png -> Tela inicial pedindo a chave de licença Ed25519
-2. 02_visual_hub_multilang.png -> Hub Visual principal com avatar e seletor de idiomas
-3. 03_b2b_supervisor.png -> Aba Supervisor B2B ou Operações
-4. 04_diagnostics_provenance.png -> Aba Configurações & Diagnóstico mostrando o selo "Assinatura de Autoria Ed25519: Válida — Kaue"
