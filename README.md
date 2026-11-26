@@ -27,7 +27,7 @@ Diferente de ferramentas SaaS tradicionais que cobram por assento e retêm dados
 
 ## 🇺🇸 Overview (EN-US)
 
-**NELYS Enterprise R59** is a self-contained, modular multi-agent enterprise platform engineered to unify **autonomous B2B support, RPA workflow automation, 9:16 media production, and revenue orchestration** inside a single high-performance local hub.
+**NELYS Enterprise ** is a self-contained, modular multi-agent enterprise platform engineered to unify **autonomous B2B support, RPA workflow automation, 9:16 media production, and revenue orchestration** inside a single high-performance local hub.
 
 Unlike cloud-locked SaaS tools with escalating per-seat costs and data-exposure risks, NELYS runs on a **100% BYOK (Bring Your Own Key)** architecture—delivering full data sovereignty, native **GDPR/LGPD** compliance, and zero middleman infrastructure overhead.
 
