@@ -19,7 +19,7 @@
 
 ## 🇧🇷 Visão Geral (PT-BR)
 
-A **NELYS Enterprise R59** é uma plataforma autônoma multi-agente, modular e autocontida, projetada para unificar **atendimento B2B inteligente, automação operacional (RPA), produção de mídia 9:16 e orquestração de receita** em uma única estação de trabalho local de alta performance.
+A **NELYS Enterprise ** é uma plataforma autônoma multi-agente, modular e autocontida, projetada para unificar **atendimento B2B inteligente, automação operacional (RPA), produção de mídia 9:16 e orquestração de receita** em uma única estação de trabalho local de alta performance.
 
 Diferente de ferramentas SaaS tradicionais que cobram por assento e retêm dados sensíveis em servidores terceiros, a NELYS opera sob arquitetura **100% BYOK (*Bring Your Own Key*)**, garantindo soberania total dos dados, conformidade nativa com **LGPD/GDPR** e margem operacional máxima.
 
