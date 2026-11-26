@@ -61,9 +61,9 @@ Unlike cloud-locked SaaS tools with escalating per-seat costs and data-exposure 
 
 ---
 
-## 🔮 What NELYS R59 Can Do (Enterprise Expansion & White-Label Potential)
+## 🔮 What NELYS  Can Do (Enterprise Expansion & White-Label Potential)
 
-Because NELYS R59 was built with a decoupled bridge architecture (`Web Hub ↔ Python Core ↔ Modular Skills`), buyers and licensees can rapidly deploy it across high-margin verticals:
+Because NELYS  was built with a decoupled bridge architecture (`Web Hub ↔ Python Core ↔ Modular Skills`), buyers and licensees can rapidly deploy it across high-margin verticals:
 
 1. **White-Label Enterprise AI Workstation:** Rebrand the visual hub, avatar, and declarative JSON language packs to launch a proprietary desktop AI suite under your company's brand in days.
 2. **High-Volume B2B Customer Operations & Helpdesk:** Connect internal knowledge bases (Open Notebook + FTS5 semantic/keyword indexing) to deploy offline-capable support agents without per-token cloud markups.
@@ -83,5 +83,5 @@ Because NELYS R59 was built with a decoupled bridge architecture (`Web Hub ↔ P
 ## 📩 Contact & Executive Demo
 
 * **Author & IP Owner:** Kaue
-* **Product:** NELYS Enterprise R59
+* **Product:** NELYS Enterprise 
 * **Available for:** Live 5-minute executive walkthrough, technical due diligence, and commercial term sheet review.
