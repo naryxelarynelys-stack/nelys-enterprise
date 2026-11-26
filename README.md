@@ -1,6 +1,6 @@
 <div align="center">
 
-# NELYS Enterprise R59
+# NELYS Enterprise 
 ### Autonomous Multi-Agent Operations, B2B Support & Revenue Orchestration Platform
 
 [![License: Proprietary Commercial](https://img.shields.io/badge/License-Proprietary%20Commercial-blueviolet.svg)](docs/LICENSING_AND_MA.md)
